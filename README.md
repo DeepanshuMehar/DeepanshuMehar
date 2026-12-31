@@ -27,21 +27,24 @@
 
 ### Stack
 
-**Languages** &mdash; Python (primary) · Rust (learning) · C++ · Bash · PowerShell<br>
+**Languages** &mdash; Python (primary) · Rust (learning) · C++ · Bash · PowerShell
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,rust,cpp,bash,powershell&theme=dark">
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,rust,cpp,bash,powershell&theme=light">
   <img alt="Languages: Python, Rust, C++, Bash, PowerShell" src="https://skillicons.dev/icons?i=py,rust,cpp,bash,powershell&theme=dark" height="42">
 </picture>
 
-**Backend & AI** &mdash; FastAPI · Django · TensorFlow · MySQL · SQLite<br>
+**Backend & AI** &mdash; FastAPI · Django · TensorFlow · MySQL · SQLite
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,django,tensorflow,mysql,sqlite&theme=dark">
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,django,tensorflow,mysql,sqlite&theme=light">
   <img alt="Backend and AI: FastAPI, Django, TensorFlow, MySQL, SQLite" src="https://skillicons.dev/icons?i=fastapi,django,tensorflow,mysql,sqlite&theme=dark" height="42">
 </picture>
 
-**Systems & Tools** &mdash; Arch Linux · Linux · Git · GitHub · AWS · Electron (learning)<br>
+**Systems & Tools** &mdash; Arch Linux · Linux · Git · GitHub · AWS · Electron (learning)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arch,linux,git,github,aws,electron&theme=dark">
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arch,linux,git,github,aws,electron&theme=light">
@@ -55,6 +58,7 @@
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=DeepanshuMehar&show_icons=true&hide_border=true&bg_color=f6f7f5&title_color=2e7d5b&icon_color=2e7d5b&text_color=18201c">
   <img alt="GitHub statistics for DeepanshuMehar" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DeepanshuMehar&show_icons=true&hide_border=true&bg_color=0e1110&title_color=4d9e78&icon_color=4d9e78&text_color=e4e8e5" height="165">
 </picture>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DeepanshuMehar&layout=compact&hide_border=true&bg_color=0e1110&title_color=4d9e78&text_color=e4e8e5">
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DeepanshuMehar&layout=compact&hide_border=true&bg_color=f6f7f5&title_color=2e7d5b&text_color=18201c">
