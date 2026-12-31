@@ -17,10 +17,10 @@ I enjoy exploring how things work under the hood, building tools, and experiment
 
 ### Side Notes
 
-- **Currently playing:** *(add your current game)*
-- **Favourite games:** *(add your favourites)*
+- **Currently playing:** Phantom Blade Zero
+- **Favourite game:** Red Dead Redemption 2
 - **Favourite programming language:** Python
-- **Current Linux environment:** Arch Linux · Hyprland (Lua) · Waybar · Kitty
+- **Environment:** Arch Linux + Hyprland (laptop) · Windows 11 (PC)
 
 ### Connect
 
