@@ -1,5 +1,5 @@
 # 🐧 About Me:
-🧊 Hi, I’m Deepanshu Mehar — 8th Sem B.Tech CSE student from Raipur, India<br>🎮 Interested in AI/ML, Linux Ricing, Math, Gaming & Tech Gadgets<br>🦀 Currently learning Rust & Electron while building local AI/RAG systems<br>🛠️ Down to collaborate on open-source AI assistants, Linux/Android tooling & weird side projects<br>📩 Reach out: deepansum404@gmail.com
+🧊 Hi, I’m Deepanshu Mehar — B.Tech CSE student from Raipur, India<br>🎮 Interested in AI/ML, Linux Ricing, Math, Gaming & Tech Gadgets<br>🦀 Currently learning Rust & Electron while building local AI/RAG systems<br>🛠️ Down to collaborate on open-source AI assistants, Linux/Android tooling & weird side projects<br>📩 Reach out: deepansum404@gmail.com
 
 ## 🔗 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/deepanshu-mehar-d33) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/not_icebear8all/) [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=google-chrome&logoColor=white)](https://d33-dev.pages.dev/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:deepansum404@gmail.com)
