@@ -24,6 +24,7 @@
 | [**DEX**](https://github.com/DeepanshuMehar/DEX) | Personal AI assistant with web search, vision, image generation, voice interaction, and local memory. |
 | [**d33-rice**](https://github.com/DeepanshuMehar/d33-rice) | Lightweight Arch Linux + Hyprland v0.57 Lua rice for laptops with adaptive Waybar, Theme Manager, and a live GTK3 Pac-Man Easter egg. |
 | [**ezJioSTB**](https://github.com/DeepanshuMehar/ezJioSTB) | Modular Jio STB (JMSD200A) setup, ADB unlock, debloat, and app pack kit. |
+| [**JioLine**](https://github.com/DeepanshuMehar/JioLine) | Modernized native Android app for JioFiber/AirFiber landline calling with PJSIP, Focus UI, and Android Telecom integration. |
 
 ### Stack
 
