@@ -55,15 +55,15 @@
 ### Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=DeepanshuMehar&show_icons=true&hide_border=true&bg_color=0e1110&title_color=4d9e78&icon_color=4d9e78&text_color=e4e8e5">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=DeepanshuMehar&show_icons=true&hide_border=true&bg_color=f6f7f5&title_color=2e7d5b&icon_color=2e7d5b&text_color=18201c">
-  <img alt="GitHub statistics for DeepanshuMehar" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DeepanshuMehar&show_icons=true&hide_border=true&bg_color=0e1110&title_color=4d9e78&icon_color=4d9e78&text_color=e4e8e5" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=DeepanshuMehar&show_icons=true&hide_border=true&bg_color=0e1110&title_color=d9944a&icon_color=d9944a&text_color=e4e8e5">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=DeepanshuMehar&show_icons=true&hide_border=true&bg_color=f6f7f5&title_color=9b5a18&icon_color=9b5a18&text_color=18201c">
+  <img alt="GitHub statistics for DeepanshuMehar" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DeepanshuMehar&show_icons=true&hide_border=true&bg_color=0e1110&title_color=d9944a&icon_color=d9944a&text_color=e4e8e5" height="165">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DeepanshuMehar&layout=compact&hide_border=true&bg_color=0e1110&title_color=4d9e78&text_color=e4e8e5">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DeepanshuMehar&layout=compact&hide_border=true&bg_color=f6f7f5&title_color=2e7d5b&text_color=18201c">
-  <img alt="Top languages for DeepanshuMehar" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DeepanshuMehar&layout=compact&hide_border=true&bg_color=0e1110&title_color=4d9e78&text_color=e4e8e5" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DeepanshuMehar&layout=compact&hide_border=true&bg_color=0e1110&title_color=d9944a&text_color=e4e8e5">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DeepanshuMehar&layout=compact&hide_border=true&bg_color=f6f7f5&title_color=9b5a18&text_color=18201c">
+  <img alt="Top languages for DeepanshuMehar" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DeepanshuMehar&layout=compact&hide_border=true&bg_color=0e1110&title_color=d9944a&text_color=e4e8e5" height="165">
 </picture>
 
 ### Links
